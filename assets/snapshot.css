@@ -1,0 +1,10 @@
+/* Static-snapshot overrides: the live site reveals text/animations with scripts; this snapshot ships no scripts. */
+.fusion-animated{opacity:1!important;visibility:visible!important}
+[class*="awb-title__scroll-reveal"] .char,[class*="awb-title__scroll-reveal"] .word,[class*="awb-title__scroll-reveal"] .line{
+  opacity:1!important;transform:none!important;color:var(--awb-text-color,inherit)!important;
+  background-image:none!important;-webkit-text-fill-color:currentColor!important}
+.awb-off-canvas-wrap{display:none!important}
+.to-top-container{display:none!important}
+#snapshot-note{pointer-events:none}
+.fusion-title[class*="awb-title__scroll-reveal"]{--awb-text-color:var(--awb-animated-text-color)}
+.fusion-title[class*="awb-title__scroll-reveal"] .title-heading-left,.fusion-title[class*="awb-title__scroll-reveal"] .title-heading-center,.fusion-title[class*="awb-title__scroll-reveal"] .title-heading-right{color:var(--awb-animated-text-color)!important}
