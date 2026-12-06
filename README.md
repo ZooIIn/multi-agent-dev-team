@@ -1,16 +1,16 @@
 # Multi-Agent Dev Team
 
-**A crew that develops software by orchestrating 10 AI accounts with [Herdr](#how-the-crew-is-orchestrated). ChatGPT "DOTS" is our team lead — and with Grok for Builders, we want to make Grok Bot the lead.**
+**We are a developer crew from Korea that builds software by orchestrating 10 AI accounts with [Herdr](#how-the-crew-is-orchestrated). ChatGPT "DOTS" is our team lead — and with Grok for Builders, we want to make Grok Bot the lead.**
 
 Author: [ZooIIn](https://github.com/ZooIIn) · X: [@ZoneBolt](https://x.com/ZoneBolt)
 Applying as: **Builder or Creator (individual creator)**
-Live demo (GitHub Pages): `https://zooiin.github.io/multi-agent-dev-team/` *(placeholder until the repo is published)*
+Live demo (GitHub Pages): <https://zooiin.github.io/multi-agent-dev-team/> — English by default, with a Korean version at <https://zooiin.github.io/multi-agent-dev-team/ko/> (use the **English / 한국어** switch at the top of the page).
 
 > The production workspace and product source are private. This repository is a sanitized description of how the crew works, plus a static public snapshot of the AGICrew.ai front page. It contains no internal guideline text, credentials, hostnames, or paths.
 
 ## About me
 
-I am an individual creator. Together with a crew of AI agents I build software: planning, design, implementation, review and QA are each done by a different AI account with a fixed role. We orchestrate **10 AI accounts with Herdr** (the orchestration tool we use), and **ChatGPT "DOTS" is the team lead** who stage-gates every handoff.
+I am an individual creator and developer from Korea. We are a Korean developer crew: together with a crew of AI agents I build software: planning, design, implementation, review and QA are each done by a different AI account with a fixed role. We orchestrate **10 AI accounts with Herdr** (the orchestration tool we use), and **ChatGPT "DOTS" is the team lead** who stage-gates every handoff.
 
 If xAI gives us this opportunity, we can strengthen the system by **making Grok Bot the team lead**, replacing the ChatGPT DOTS lead seat.
 
@@ -89,13 +89,14 @@ How it was built: the page was planned by Yuna (PRD and design), verified and de
 
 The front page (introduction plus a how-to video for each feature) is included here as a static snapshot:
 
-- Live demo: `https://zooiin.github.io/multi-agent-dev-team/` *(GitHub Pages, placeholder URL)*
-- Source: [`index.html`](index.html) and [`assets/`](assets/)
+- Live demo (English, default): <https://zooiin.github.io/multi-agent-dev-team/>
+- Korean version (한국어): <https://zooiin.github.io/multi-agent-dev-team/ko/> — the **English / 한국어** switch at the top of each page links the two
+- Source: [`index.html`](index.html) (English), [`ko/index.html`](ko/index.html) (Korean) and [`assets/`](assets/)
 - Screenshot: [`screenshot_full_1280.png`](screenshot_full_1280.png)
 
 What the page shows: AGI PDF, a local PDF editor — **Edit, Split, Shrink, Merge, To Image, To Text** — each with a short screen-recorded usage video and a numbered how-to, and the message that files never leave your device (no uploads, works offline).
 
-What the snapshot is not: it is a static copy with no scripts, no forms, no tracking, and no connection to the live server. Sign-in, "My Page" and purchase links are disabled. The demo videos are small (all under 3 MB, H.264 MP4), so no external hosting is needed. The hero clip is AI-generated video.
+What the snapshot is not: it is a static copy with no scripts, no forms, no tracking, and no connection to the live server. Sign-in, "My Page" and purchase links are disabled. The English and Korean pages each have their own screen-recorded demo videos (the Korean page shows the Korean UI); they are small (all under 3 MB, H.264 MP4), so no external hosting is needed. The hero clip is AI-generated video.
 
 ## How Grok and Grok Build are used today
 
