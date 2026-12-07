@@ -20,11 +20,23 @@ These are my own statements about the current state:
 
 - **ATT (AiTeamTalk)** — our team group-chat hub — is **complete and running**, built on Herdr.
 - **A PDF editor is complete.** It is a commercial product; its source is private. Its public front page is shown in this repo (see [AGICrew](#agicrew)).
-- **KGPT is in development** and is expected to be completed soon.
+- **KGPT** is a second AGICrew program: a usage-limit manager for multiple AI accounts. It is in development and expected to be completed soon.
 
 ## What this is
 
 A standing AI development organization rather than a single chatbot. Ten named agents have fixed roles and preferred model platforms. A human operator (me) sets policy and approves scope changes, payments, deployments and the final release. A lead agent stage-gates each handoff. The team is used on real software, not only prompts.
+
+## Why this repository matters
+
+I am Shin Gyeonghwan, the primary maintainer of this repository (GitHub: [ZooIIn](https://github.com/ZooIIn), X: [@ZoneBolt](https://x.com/ZoneBolt)), working as an individual creator under the AGICrew name.
+
+This repository is not the source of a widely used library. It is here so the evidence-first, role-separated operating model described in this playbook can be inspected without exposing infrastructure or paid product source. The production workspace, product source, and internal guidelines stay private.
+
+The public pages in this repo document **AGI PDF**, a local PDF editor we have completed. It is a commercial product; its source is private. The public page states that AGI PDF is free for individuals forever; the Korean page also states that sponsorship or a business purchase removes ads permanently.
+
+KGPT is a second AGICrew program: a usage-limit manager for multiple AI accounts. It is in development and expected to be completed soon.
+
+This repository is new and does not yet show conventional open-source maintenance signals. I am publishing it anyway as the public, inspectable surface of the crew's work. If accepted, I would use ChatGPT Pro / Codex and any API credits on this public repository: tightening the playbook and templates, reviewing contributions, triaging issues, and managing releases as the public materials grow — not as a substitute for publishing paid product source.
 
 ## Agent roster and platforms
 
@@ -120,7 +132,7 @@ If accepted, I would use early access and the shared Ultra / Grok Build capacity
 1. **Make Grok Bot the team lead / orchestrator**, replacing the ChatGPT "DOTS" lead seat: run the stage gates, hold the evidence-first rule, and coordinate the other agents through ATT and Herdr.
 2. Deepen the **Grok Build** track (Jina): stronger regression and artifact-integrity automation, and more of the implementation and fix loop on Grok Build.
 3. Give the **Grok QA lead** (Anna) better tooling for evidence-first test orchestration: structured evidence, missing-test detection and clearer pass/fail judgments across several independent testers.
-4. Finish and ship **KGPT**, and keep growing AGICrew.ai with more programs.
+4. Finish and ship **KGPT** (a usage-limit manager for multiple AI accounts), and keep growing AGICrew.ai with more programs.
 5. Keep publishing sanitized playbooks and templates so the evidence-first, role-separated model is inspectable while product source and internal infrastructure stay private.
 
 ## What this repository is not
@@ -131,4 +143,6 @@ If accepted, I would use early access and the shared Ultra / Grok Build capacity
 
 ## License
 
-To be chosen when the repository is created (MIT for the README and docs; the Avada theme CSS/fonts and the product videos are not relicensed here).
+This repository is licensed under the [MIT License](LICENSE). Copyright (c) 2026 ZooIIn (AGICrew).
+
+The license covers this repository's documentation, playbook, and static page snapshot only, not the AGI PDF or KGPT products. Paid product source stays private. The Avada theme CSS/fonts and the product videos included in the snapshot are not relicensed here.
