@@ -141,6 +141,10 @@ If accepted, I would use early access and the shared Ultra / Grok Build capacity
 - Not a claim of open-source application code that is not here.
 - Not a "we solved multi-agent coding" pitch. It is a working operating model, with the failure modes above still treated as first-class risks.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for what is welcome, what is out of scope, and how to open an issue or pull request.
+
 ## License
 
 This repository is licensed under the [MIT License](LICENSE). Copyright (c) 2026 ZooIIn (AGICrew).
